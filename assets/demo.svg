@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Flappy Bird 8086 demo preview">
+<title>Flappy Bird 8086 — demo preview (animated illustration, not a screen capture)</title>
+<style>@keyframes pipe{from{transform:translateX(0)}to{transform:translateX(-760px)}}@keyframes bob{0%,100%{transform:translateY(-38px)}50%{transform:translateY(38px)}}.p1{animation:pipe 3.2s linear infinite}.p2{animation:pipe 3.2s linear infinite;animation-delay:-1.6s}.bird{animation:bob 1.1s ease-in-out infinite}</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#0a0e1a"/><stop offset="1" stop-color="#121a30"/>
+</linearGradient>
+<pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+<path d="M64 0H0V64" fill="none" stroke="#ffffff" stroke-opacity=".05"/>
+</pattern>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5">
+<stop offset="0" stop-color="#78e678" stop-opacity=".32"/><stop offset="1" stop-color="#78e678" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect width="640" height="360" fill="url(#bg)"/>
+<rect width="640" height="360" fill="url(#grid)"/>
+<circle cx="530" cy="80" r="360" fill="url(#glow)"/>
+<circle cx="530" cy="80" r="230" fill="none" stroke="#78e678" stroke-opacity=".35" stroke-width="2"/>
+<text x="320" y="36" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">Flappy Bird 8086 — demo preview</text><g class="p1"><rect x="680" y="0" width="70" height="105" fill="#3cbe5a"/><rect x="675" y="80" width="80" height="25" fill="#2e9e4a"/><rect x="680" y="235" width="70" height="85" fill="#3cbe5a"/><rect x="675" y="235" width="80" height="25" fill="#2e9e4a"/></g><g class="p2"><rect x="680" y="0" width="70" height="160" fill="#3cbe5a"/><rect x="675" y="135" width="80" height="25" fill="#2e9e4a"/><rect x="680" y="290" width="70" height="30" fill="#3cbe5a"/><rect x="675" y="290" width="80" height="25" fill="#2e9e4a"/></g>
+<rect x="0" y="320" width="640" height="40" fill="#46a050"/>
+<g class="bird"><ellipse cx="160" cy="180" rx="30" ry="25" fill="#ffd73c"/>
+<ellipse cx="148" cy="190" rx="14" ry="9" fill="#f0b428"/>
+<circle cx="178" cy="170" r="10" fill="#ffffff"/><circle cx="182" cy="170" r="5" fill="#14141e"/>
+<polygon points="188,182 214,190 188,198" fill="#ff8c32"/></g></svg>
